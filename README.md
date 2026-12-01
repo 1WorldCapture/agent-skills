@@ -15,6 +15,7 @@ This repository never distributes HeroUI Pro source code, credentials, or licens
 | `mission-crew` | Captain → PM 任务编排：对齐目标、写临时 OpenSpec BRIEF、在 worktree 中只拉起 PM，并由 PM 产出 proposal。 |
 | `pi-sdk` | 在 Pi Coding Agent SDK（`@earendil-works/pi-coding-agent`）上构建自定义 Agent 的参考：从跑通第一个会话，到定制行为、工具与运行时扩展。 |
 | `setup-heroui-pro` | Scaffold or upgrade HeroUI Pro Web, Native, and monorepo projects through a resumable workflow with credential preflight, stable/beta enforcement, atomic project-local Skill downloads, and redacted MCP verification. |
+| `translate-offline-html-books` | 逐章翻译离线 HTML 书籍，复用原书资源，维护译本目录并检查代码、锚点和链接。 |
 
 ## Install
 
